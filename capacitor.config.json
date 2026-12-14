@@ -1,0 +1,9 @@
+{
+  "appId": "com.pharmvic.convoflow",
+  "appName": "ConvoFlow",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  }
+}
